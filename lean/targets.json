@@ -24,6 +24,30 @@
           "value": "这个问题判定逐个闭正交关系都有团大小上界，能否保证每个这样的关系都容许有限开放独立覆盖。"
         }
       },
+      "review": {
+        "boundary_cases": "The formulas include empty spaces, empty relations and arbitrary clique subsets. The finite-set conjunct excludes infinite cliques, and the cover formula allows overlaps and repeated members.",
+        "correspondence": {
+          "conclusion": "The proposition asks for a space with bounded cliques on every closed orthogonality and a closed orthogonality admitting no finite open independent cover.",
+          "correspondence": "SimpleGraph supplies symmetry and irreflexivity. Finite and ncard express an actual clique bound. Open members of a finite indexed family cover the space and are individually independent.",
+          "definitions": "Section 1 defines symmetric irreflexive orthogonality, whole-product closure and pairwise cliques. Remark 1 defines open chromatic number by open independent covers.",
+          "hypotheses": "The witness ranges over spaces with an arbitrary topology. Both properties restrict their respective graph quantifiers through the closed adjacency condition.",
+          "reviewer": "site-review-gRRhW75HqlJsO0HWNvJ_EWiCci5tYlVSVjdxtnOww-w",
+          "scope": "This is Question 2 in Section 5 on page 11. Its definitions come from Section 1, pages 1 through 3, and its unresolved source status from the Verification paragraph on page 12.",
+          "source_statement": "Section 5, Question 2 asks whether finite open chromatic number implies bounded cliques strictly. The frozen manuscript spells out the equivalent existence question."
+        },
+        "dependencies": "The statement uses Mathlib simple graph, set cardinality and topology APIs. The interpretation of strictness uses the implication already established in Remark 1(i).",
+        "domains": "The carrier is a Type with a TopologicalSpace structure. Graphs range over the full carrier, clique candidates over all subsets, and finite cover families over every natural index size.",
+        "evidence": {
+          "audit_sha256": "e9e92919272236ab8acaf8a3011dd40c7c3912cb30926799718b0e8b6026e679",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0140c4b04903eb0768a95634ead340d4b45c0f840827afafbbd24e195f67395d"
+        },
+        "nonvacuity": "The empty graph is closed on every space. The existential proposition requires a graph on the chosen space for which every finite family fails openness, coverage or independence.",
+        "preparer": "site-publication-c8d592bb8159a3b5345cc7c26271a047cfa61049",
+        "reviewer": "site-review-gRRhW75HqlJsO0HWNvJ_EWiCci5tYlVSVjdxtnOww-w",
+        "source_sha256": "c70d07bdc29d62d23fb298f9591b40abba874d171ad6fdf91f21eae2442f34a3",
+        "target_digest": "d77de7ff93b42da1f9f45638fe2f44ac08f19332bbc07c4b48a2af0f2bf56d8f"
+      },
       "source": {
         "authors": [
           "David V. Feldman",
@@ -35,7 +59,7 @@
         "revision": "c8d592bb8159a3b5345cc7c26271a047cfa61049",
         "sha256": "c70d07bdc29d62d23fb298f9591b40abba874d171ad6fdf91f21eae2442f34a3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d77de7ff93b42da1f9f45638fe2f44ac08f19332bbc07c4b48a2af0f2bf56d8f"
     }
   }

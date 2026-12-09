@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty relation is permitted. Relations that accumulate at a diagonal point can fail the full-product closedness condition.",
+      "clause": "closed-orthogonality",
+      "conclusion": "Every and only closed orthogonalities enter the graph clauses, since each symmetric irreflexive relation can serve as the adjacency of a simple graph.",
+      "definitions": "A Mathlib SimpleGraph has symmetric adjacency and excludes loops. The set of adjacent ordered pairs represents the relation.",
+      "dependencies": "Mathlib supplies the simple graph structure and the product topology. This correspondence does not require a separation axiom.",
+      "hypotheses": "The adjacency set must be closed in the product topology on all of X × X. The same antecedent occurs in both properties.",
+      "nonvacuity": "The adjacency premise is realizable on any space by the empty relation, whose adjacency set is closed.",
+      "quantifiers": "Each space carries a topology and both property definitions range over every simple graph on its points before testing closedness.",
+      "scope_and_credit": "Section 1, page 1 defines orthogonality. Remark 1(ii), page 3 distinguishes the full-product closedness used by Feldman and Wilce.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty and singleton cliques satisfy the pairwise predicate. Infinite clique candidates are still quantified over and would violate S.Finite.",
+      "clause": "bounded-cliques",
+      "conclusion": "S.Finite and S.ncard ≤ N together express a finite size bound on every clique of the given graph.",
+      "definitions": "IsClique asserts adjacency between distinct elements of the set. On a finite set, ncard is the number of its elements.",
+      "dependencies": "The clique API supplies IsClique and Set.Card supplies ncard. The explicit finite conjunct handles the infinite-set convention of ncard.",
+      "hypotheses": "The graph satisfies the closed-orthogonality condition. A set S is tested for being a clique and has no separate finiteness assumption.",
+      "nonvacuity": "On a nonempty space even an empty graph has singleton cliques. The universal clause therefore constrains the bound on an actual clique.",
+      "quantifiers": "The order is every graph, then a natural number N for that graph, then every clique subset S on which that same N must work.",
+      "scope_and_credit": "The per-relation bound is Feldman and Wilce Definition 1, page 2. Definition 2, page 3 lifts the bound to every closed orthogonality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty space admits the zero-member cover. An indexed family may repeat members or have overlapping open sets.",
+      "clause": "finite-open-independent-cover",
+      "conclusion": "Existence of a finite open independent cover is exactly finiteness of the least cardinality of such a cover for the given relation.",
+      "definitions": "A finite cover is a family indexed by Fin m. IsOpen tests openness and the pointwise adjacency predicate tests independence.",
+      "dependencies": "Fin m indexes finite families. The rectangle argument in Lemma 1 explains why the collection of open independent neighborhoods always covers.",
+      "hypotheses": "Closedness is tested on the full space before the existence of a cover is required. Its members are subject to openness and pairwise independence within each set.",
+      "nonvacuity": "A nonempty space cannot satisfy the coverage clause with zero members. The empty graph on any space admits a one-member cover by the full space.",
+      "quantifiers": "For every closed graph the number m and the entire family U may depend on that graph. Every point is covered and independence is checked within each member.",
+      "scope_and_credit": "Remark 1(i), page 3 defines open chromatic number by covers. Section 5, page 11 imposes finite open chromatic number for every closed orthogonality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On the empty space the finite cover property holds, so it cannot witness strictness. Spaces satisfying compactness also admit finite open independent covers.",
+      "clause": "strictness-witness",
+      "conclusion": "The existential conjunction affirms strictness of finite open chromatic number implying bounded cliques. Classically the negative conjunct supplies a closed graph with no finite cover.",
+      "definitions": "The two predicates express universal bounded cliques and universal existence of finite open independent covers. The target negates the second predicate.",
+      "dependencies": "There is no imported solution in the target. Remark 1(i) supplies the context for interpreting the implication whose strictness is asked in Section 5.",
+      "hypotheses": "Question 2 imposes no compactness or separation condition on the witness. Closure of each graph is tested within its own quantifier.",
+      "nonvacuity": "The quantifiers require one topology with both conjuncts. A graph with bounded cliques and no finite cover gives only the second conjunct until all closed graphs are checked for bounds.",
+      "quantifiers": "The existential binders choose the carrier and its topology together. Both properties then use this very topology on the same space.",
+      "scope_and_credit": "Feldman and Wilce pose Question 2 on page 11 and record it as unresolved on page 12. Any subsequent formal solution has separate attribution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0140c4b04903eb0768a95634ead340d4b45c0f840827afafbbd24e195f67395d",
+  "repository": "lean4human/L4H-20261209-102014-8243-FeldmanWilceBoundedCliquesOpenChromatic",
+  "reviewer_operation": "site-review-gRRhW75HqlJsO0HWNvJ_EWiCci5tYlVSVjdxtnOww-w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen Original statement gives the existential form of Section 5 Question 2 and both equivalent quantifier descriptions. All four mathematical clauses are accounted for by the witness quantifier and conjunction, the two graph closure premises, the finite clique bound for every clique and the finite open cover predicate. Section 1 and Remark 1 supply the definitions. Page 12 confirms the original unresolved status and separates it from any later proof.",
+  "source_digest": "c70d07bdc29d62d23fb298f9591b40abba874d171ad6fdf91f21eae2442f34a3",
+  "target_id": "proposition"
+}
