@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-102014-8243-FeldmanWilceBoundedCliquesOpenChromatic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a topological space $X$ with the bounded clique property but without the finite open chromatic property? In other words, can every closed orthogonality on $X$ have bounded clique sizes, while some closed orthogonality on $X$ admits no finite cover by open independent sets?",
+          "title": "Bounded cliques versus finite open chromatic number (Feldman–Wilce, Question 2)",
+          "value": "The answer determines whether per-relation bounds on clique sizes guarantee finite open independent covers for all closed orthogonalities on a space."
+        },
+        "zh": {
+          "statement": "是否存在具有有界团性质、但不具有有限开放色数性质的拓扑空间 $X$？也就是说，是否存在这样的 $X$，其上每个闭正交关系各有一个适用于其所有团的有限上界，而其中某个关系的开放独立集无法组成 $X$ 的有限覆盖？",
+          "title": "有界团性质与有限开放色数性质（Feldman–Wilce 问题 2）",
+          "value": "这个问题判定逐个闭正交关系都有团大小上界，能否保证每个这样的关系都容许有限开放独立覆盖。"
+        }
+      },
+      "source": {
+        "authors": [
+          "David V. Feldman",
+          "Alexander Wilce"
+        ],
+        "locator": "arXiv:2608.13320v1, §5 (Chromatic Questions), Question 2, “Is the second implication strict?” Printed and PDF p. 11. The second implication is from the finite open chromatic property to the bounded clique property. See Definition 1 on p. 2 and Remark 1(i) and Definition 2 on p. 3.",
+        "path": "README.md",
+        "prior_credit": "Feldman and Wilce prove that a finite open independent cover bounds clique sizes (Remark 1(i)) and that any space with a countably compact countable power has bounded cliques (Theorem 1). The TrureTuring documentation cites a conditional predecessor under diamond from Brandsma, van Hartskamp and van Mill, Example 2.3.",
+        "revision": "c8d592bb8159a3b5345cc7c26271a047cfa61049",
+        "sha256": "c70d07bdc29d62d23fb298f9591b40abba874d171ad6fdf91f21eae2442f34a3"
+      },
+      "state": "preparing",
+      "target_digest": "d77de7ff93b42da1f9f45638fe2f44ac08f19332bbc07c4b48a2af0f2bf56d8f"
+    }
+  }
 }
